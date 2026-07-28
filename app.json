@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "QuillMind AI",
+    "slug": "quillmind-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.purplequillstudios.quillmindai"
+    }
+  }
+}
